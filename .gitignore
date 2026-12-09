@@ -1,0 +1,16 @@
+# Compiled Java classes
+out/
+*.class
+
+# JDBC driver binary (follow lib/README_DRIVER.txt to download)
+lib/*.jar
+
+# Local environment secrets
+.env
+
+# OS / IDE / Logs
+.vscode/
+*.log
+Thumbs.db
+.DS_Store
+
